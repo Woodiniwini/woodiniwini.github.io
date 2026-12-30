@@ -13,7 +13,6 @@
         integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
     <link rel="stylesheet" href="./css/image-zoom.css">
     <link rel="stylesheet" href="./css/additional.css">
-    <!-- <link rel="stylesheet" href="./css/adminlte.css"> -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
         crossorigin="anonymous"></script>
@@ -86,18 +85,6 @@
         </div>
     </header>
     <!-- Slider End -->
-    <!-- Button for Background Music -->
-    <section>
-        <div class="row py-2">
-            <div class="col-sm-6 d-flex justify-content-center">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/z11N7q2j1gA?si=8snyVAOPz1lf7EAu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-            <div class="col-sm-6 d-flex justify-content-center">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/iA28xS9nxSY?si=uQyrP5SSSrC6FtEm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-        </div>
-    </section>
-    <!-- Button for Background Music End -->
     <!-- Page Content -->
     <section class="p-2 bg-light">
         <ul class="nav nav-tabs" id="myTab" role="tablist">
@@ -126,6 +113,10 @@
             <li class="nav-item" role="presentation">
                 <button class="nav-link" id="overcooked-tab" data-bs-toggle="tab" data-bs-target="#overcooked"
                     type="button" role="tab" aria-controls="overcooked" aria-selected="false">Overcooked 2</button>
+            </li>
+            <li>
+                <button class="nav-link" id="videos-tab" data-bs-toggle="tab" data-bs-target="#videos" type="button"
+                    role="tab" aria-controls="videos" aria-selected="false">Videos</button>
             </li>
         </ul>
         <div class="tab-content" id="myTabContent">
@@ -1106,6 +1097,18 @@
                     </div>
                 </div>
             </div>
+            <div class="tab-pane fade" id="videos" role="tabpanel" aria-labelledby="videos-tab">
+                <div class="video-grid">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/z11N7q2j1gA?si=8snyVAOPz1lf7EAu"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/vd2Td2qGYmg?si=HS3HdL9LYjdfLevd"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1166,16 +1169,6 @@
     <!-- Scripts -->
     <script src="./js/index.bundle.min.js"></script>
     <script src="./js/additional.js"></script>
-    <script>
-        var audio = new Audio('files/bois/barbie_metal_1.mp3');
-        audio.volume = 0.1;
-
-        jq("#audio-button").on("click", function () {
-            audio.play();
-            this.style.display = "none";
-            audio.loop = true;
-        });
-    </script>
     <!-- Scripts End -->
 </body>
 
